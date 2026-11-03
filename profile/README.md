@@ -99,7 +99,7 @@ UI, Components, the experience
 <td width="321px" valign="top">
 <br />
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-lavatory/.github/master/profile/assets/rust-dark.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/open-lavatory/.github/master/profile/assets/rust_dark.svg">
 <img src="https://raw.githubusercontent.com/open-lavatory/.github/master/profile/assets/rust.svg" width="32" height="32" alt="">
 </picture>
 
