@@ -62,7 +62,7 @@ dApp side
 <td valign="top">
   
 [**@openlv/signaling**](https://github.com/open-lavatory/open-lavatory/tree/master/packages/signaling)<br>
-<code>mqtt</code>, <code>ntfy</code>, <code>gun</code>
+<code>mqtt</code>, <code>ntfy</code>, <code>nostr</code>
 
 [**@openlv/transport**](https://github.com/open-lavatory/open-lavatory/tree/master/packages/transport)<br>
 <code>webrtc</code>
